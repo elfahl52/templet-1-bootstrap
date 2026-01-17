@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Professional Landing Page</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/7.1.0/mdb.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <!-- Container wrapper -->
+        <div class="container-fluid">
+            <!-- Toggle button -->
+            <button data-mdb-collapse-init class="navbar-toggler" type="button" data-mdb-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <i class="fas fa-bars"></i>
+    </button>
+
+            <!-- Collapsible wrapper -->
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <!-- Navbar brand -->
+                <a class="navbar-brand mt-2 mt-lg-0" href="#">
+                    <img src="https://mdbcdn.b-cdn.net/img/logo/mdb-transaprent-noshadows.webp" height="15" alt="MDB Logo" loading="lazy" />
+                </a>
+                <!-- Left links -->
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Projects</a>
+                    </li>
+                </ul>
+                <!-- Left links -->
+            </div>
+            <!-- Collapsible wrapper -->
+
+            <!-- Right elements -->
+            <div class="d-flex align-items-center">
+                <!-- Icon -->
+                <a class="link-secondary me-3" href="#">
+                    <i class="fas fa-shopping-cart"></i>
+                </a>
+
+                <!-- Notifications -->
+                <div class="dropdown">
+                    <a data-mdb-dropdown-init class="link-secondary me-3 dropdown-toggle hidden-arrow" href="#" id="navbarDropdownMenuLink" role="button" aria-expanded="false">
+                        <i class="fas fa-bell text-success"></i>
+
+                        <span class="badge rounded-pill badge-notification bg-danger">1</span>
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownMenuLink">
+                        <li>
+                            <a class="dropdown-item" href="#">Some news</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="#">Another news</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="#">Something else here</a>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Avatar -->
+                <div class="dropdown">
+                    <a data-mdb-dropdown-init class="dropdown-toggle d-flex align-items-center hidden-arrow" href="#" id="navbarDropdownMenuAvatar" role="button" aria-expanded="false">
+                        <img src="https://mdbcdn.b-cdn.net/img/new/avatars/2.webp" class="rounded-circle" height="25" alt="Black and White Portrait of a Man" loading="lazy" />
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownMenuAvatar">
+                        <li>
+                            <a class="dropdown-item" href="#">My profile</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="#">Settings</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="#">Logout</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Right elements -->
+        </div>
+        <!-- Container wrapper -->
+    </nav>
+    <!-- Navbar -->
+    <div id="mainCarousel" class="carousel slide carousel-fade" data-mdb-ride="carousel" data-mdb-carousel-init>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://mdbcdn.b-cdn.net/img/Photos/Slides/img%20(15).webp" class="d-block w-100" />
+                <div class="carousel-caption">
+                    <div class="caption-box text-center">
+                        <h1 class="display-3 fw-bold text-white mb-3">Urban Horizons</h1>
+                        <p class="lead text-white-50">Discover the world from a new perspective with our premium tours.</p>
+                        <button class="btn btn-primary btn-lg mt-3" data-mdb-ripple-init>Explore More</button>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://mdbcdn.b-cdn.net/img/Photos/Slides/img%20(22).webp" class="d-block w-100" />
+                <div class="carousel-caption">
+                    <div class="caption-box text-center">
+                        <h1 class="display-3 fw-bold text-white mb-3">Mountain Solitude</h1>
+                        <p class="lead text-white-50">Experience the silence of the peaks and the beauty of nature.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-mdb-target="#mainCarousel" data-mdb-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-mdb-target="#mainCarousel" data-mdb-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <div class="container my-5 py-5">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Our Services</h2>
+            <p class="text-muted">High-quality solutions for your next adventure</p>
+        </div>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://mdbcdn.b-cdn.net/img/new/standard/nature/184.webp" class="card-img-top" />
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">Adventure Awaits</h5>
+                        <p class="card-text text-muted">Explore the hidden gems of the natural world.</p>
+                        <a href="#!" class="btn btn-outline-primary btn-rounded" data-mdb-ripple-init>Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://mdbcdn.b-cdn.net/img/new/standard/nature/111.webp" class="card-img-top" />
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">Serene Places</h5>
+                        <p class="card-text text-muted">Find your inner peace in quiet locations.</p>
+                        <a href="#!" class="btn btn-outline-primary btn-rounded" data-mdb-ripple-init>Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://mdbcdn.b-cdn.net/img/new/standard/nature/112.webp" class="card-img-top" />
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">Peak Experience</h5>
+                        <p class="card-text text-muted">Reach new heights and challenge yourself.</p>
+                        <a href="#!" class="btn btn-outline-primary btn-rounded" data-mdb-ripple-init>Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="form-section shadow-inner">
+        <div class="container">
+            <div class="form-container">
+                <h2 class="text-center mb-5 fw-bold">Get In Touch</h2>
+                <form>
+                    <div class="row mb-4">
+                        <div class="col-md-6">
+                            <div class="form-outline" data-mdb-input-init>
+                                <input type="email" id="f1" class="form-control" />
+                                <label class="form-label" for="f1">Email address</label>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-outline" data-mdb-input-init>
+                                <input type="password" id="f2" class="form-control" />
+                                <label class="form-label" for="f2">Password</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-outline mb-4" data-mdb-input-init>
+                        <input type="text" id="f3" class="form-control" />
+                        <label class="form-label" for="f3">Main Address</label>
+                    </div>
+                    <div class="row mb-4">
+                        <div class="col-md-6">
+                            <div class="form-outline" data-mdb-input-init>
+                                <input type="text" id="f4" class="form-control" />
+                                <label class="form-label" for="f4">City</label>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <select class="form-select">
+                                <option selected>Choose State...</option>
+                                <option>New York</option>
+                                <option>California</option>
+                            </select>
+                        </div>
+                        <div class="col-md-2">
+                            <div class="form-outline" data-mdb-input-init>
+                                <input type="text" id="f5" class="form-control" />
+                                <label class="form-label" for="f5">Zip</label>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block btn-lg" data-mdb-ripple-init>Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-5">Build & Scale With Confidence</h2>
+            <div class="row g-4 text-start">
+                <div class="col-md-4">
+                    <div class="cta-card">
+                        <div class="cta-icon"><i class="bi bi-shield-lock"></i></div>
+                        <h5 class="fw-bold">Start Free</h5>
+                        <p class="small opacity-75">Enterprise-grade performance and security instantly.</p>
+                        <a href="#">Create account →</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="cta-card">
+                        <div class="cta-icon"><i class="bi bi-diagram-3"></i></div>
+                        <h5 class="fw-bold">Choose Stack</h5>
+                        <p class="small opacity-75">Tailored solutions for your traffic and risk scale.</p>
+                        <a href="#">Compare solutions →</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="cta-card">
+                        <div class="cta-icon"><i class="bi bi-chat-dots"></i></div>
+                        <h5 class="fw-bold">Talk to Experts</h5>
+                        <p class="small opacity-75">Architecture reviews and 24/7 onboarding support.</p>
+                        <a href="#">Contact sales →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-md-4">
+                    <div class="h4 text-white fw-bold mb-3">ExampleCloud</div>
+                    <p class="small">Global infrastructure built for modern applications and distributed teams. High performance, low latency.</p>
+                </div>
+                <div class="col-6 col-md-2 offset-md-1">
+                    <div class="footer-title">Products</div>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Edge Network</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Hosting</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2">
+                    <div class="footer-title">Company</div>
+                    <ul class="list-unstyled">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 text-md-end">
+                    <div class="footer-title">Social Media</div>
+                    <div class="fs-3">
+                        <a href="#" class="me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="me-3"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5 pt-4 border-top border-secondary small">
+                © 2026 khaled elfahl. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/7.1.0/mdb.umd.min.js"></script>
+</body>
+
+</html>

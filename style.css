@@ -1,0 +1,117 @@
+         :root {
+            --bg-main: #0b1020;
+            --bg-surface: #121833;
+            --text-primary: #e5e7eb;
+            --text-secondary: #a5b4fc;
+            --brand: #6366f1;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        /*   Carousel Styling */
+        
+        .carousel-item {
+            height: 600px;
+            position: relative;
+        }
+        
+        .carousel-item img {
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .carousel-caption {
+            right: 0 !important;
+            left: 0 !important;
+            bottom: 0 !important;
+            top: 0 !important;
+            display: flex !important;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.4);
+        }
+        
+        .caption-box {
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 80%;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        /*   Form Section */
+        
+        .form-section {
+            padding: 80px 0;
+            background: #fff;
+        }
+        
+        .form-container {
+            max-width: 900px;
+            margin: auto;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+        /*  CTA Section */
+        
+        .cta {
+            background: radial-gradient(1000px 400px at 20% -10%, rgba(99, 102, 241, 0.25), transparent 60%), var(--bg-main);
+            color: var(--text-primary);
+            padding: 100px 0;
+        }
+        
+        .cta-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 1.25rem;
+            padding: 30px;
+            height: 100%;
+            transition: 0.4s;
+        }
+        
+        .cta-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--brand);
+            background: rgba(255, 255, 255, 0.08);
+        }
+        
+        .cta-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(99, 102, 241, 0.2);
+            color: var(--text-secondary);
+            display: grid;
+            place-items: center;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        /*  Footer */
+        
+        footer {
+            background: var(--bg-surface);
+            color: #9ca3af;
+            padding: 60px 0 30px;
+        }
+        
+        footer a {
+            color: #9ca3af;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        
+        footer a:hover {
+            color: #fff;
+        }
+        
+        .footer-title {
+            color: #fff;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
